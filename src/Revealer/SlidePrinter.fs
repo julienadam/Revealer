@@ -42,8 +42,8 @@ let generateSinglePdf url outputFile header footer = task {
     let! _ = page.EvaluateExpressionHandleAsync("document.fonts.ready") 
 
     // Wait for 3 seconds for the whole page to load. Not very precise but I can't find a way to know when
-    // everything is finished redering at the moment
-    let! _ = Task.Delay(TimeSpan.FromSeconds(3))
+    // everything is finished rendering at the moment
+    let! _ = Task.Delay(TimeSpan.FromSeconds(3L))
     return! page.PdfAsync(outputFile, getPrintingOptions header footer)
 }
 
