@@ -40,7 +40,7 @@
         <PackageReference Include="Pastel" Version="4.2.0" />
         <PackageReference Include="PuppeteerSharp" Version="13.0.1" />
         <PackageReference Include="System.IO.Compression.ZipFile" Version="4.3.0" />
-        <PackageReference Include="YamlDotNet" Version="13.7.1" />
+        <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
 
     <ItemGroup>
